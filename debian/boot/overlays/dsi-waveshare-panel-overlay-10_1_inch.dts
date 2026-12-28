@@ -12,6 +12,12 @@
 		__overlay__ {
 
 			status = "okay";
+			/*
+			 * 0 = disable LP, 1 = enable LP in the horizontal
+			 * porch. HFP 40 px at 76.8 MHz (521 ns): too short for LP.
+			 */
+			d-robotics,dsi-lp-hbp-en = <0>;
+			d-robotics,dsi-lp-hfp-en = <0>;
 
 			ports {
 				port@1 {
