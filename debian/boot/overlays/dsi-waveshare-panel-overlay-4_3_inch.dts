@@ -12,6 +12,12 @@
 		__overlay__ {
 
 			status = "okay";
+			/*
+			 * 0 = disable LP, 1 = enable LP in the horizontal
+			 * porch. WH-CM480 HFP 90 px at 29.07 MHz (3096 ns): keep LP_HFP on.
+			 */
+			d-robotics,dsi-lp-hbp-en = <0>;
+			d-robotics,dsi-lp-hfp-en = <1>;
 
 			ports {
 				port@1 {
