@@ -14,10 +14,11 @@
 			status = "okay";
 			/*
 			 * 0 = disable LP, 1 = enable LP in the horizontal
-			 * porch. HFP 60 px at 50 MHz (1200 ns): too short for LP.
+			 * porch. Enable both to avoid white-dot flicker at
+			 * the bottom of the 11.9-inch panel.
 			 */
-			d-robotics,dsi-lp-hbp-en = <0>;
-			d-robotics,dsi-lp-hfp-en = <0>;
+			d-robotics,dsi-lp-hbp-en = <1>;
+			d-robotics,dsi-lp-hfp-en = <1>;
 
 			ports {
 				port@1 {
